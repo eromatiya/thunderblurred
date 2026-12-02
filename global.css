@@ -143,9 +143,6 @@ tab.tabmail-tab {
 	display: flex;
 	overflow: hidden;
 	justify-content: center;
-	width: 50% !important;
-	max-width: 50% !important;
-	min-width: 50% !important;
 }
 
 .tab-line {
